@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "389905175852",
+    "project_id": "style-hub-51b74",
+    "storage_bucket": "style-hub-51b74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:389905175852:android:a52d75cd67c70b1fd18889",
+        "android_client_info": {
+          "package_name": "com.example.style_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDW2nDu9Tribj6bnnp3BU3y-ijuR-UHMHA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
